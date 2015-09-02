@@ -1,18 +1,20 @@
 Welcome to the javatraining wiki!
 
-# Start a new Java project
+# Fork the project on Github and clone your repo to your local machine
 
-1. Start IntelliJ and create a new project via _File --> New --> Project_
+# Open the project
 
-# Set up a Java build tool
+1. Start IntelliJ and open the java training project
 
-**WARNING** Getting Maven and Gradle right the first time is a learning curve.  The repository has a couple of files you can reference if you prefer to short cut this step.
+**NOTE** IntelliJ will likely want to import this as a Gradle project.  Choose the autoimport and recommended wrapper.
 
-* Add a Maven _pom.xml_ file ([Maven tutorial] (https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html))
-* And/or add a _build.gradle_ file ([Gradle tutorial](https://docs.gradle.org/current/userguide/tutorial_java_projects.html))
+For those curious about build files:
 
-1. Add the JUnit library as a test dependency
-1. Set the source and target Java to be 1.7
+* ([Maven tutorial] (https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html))
+* ([Gradle tutorial](https://docs.gradle.org/current/userguide/tutorial_java_projects.html))
+
+1. Note the JUnit library as a test dependency
+1. Note the the source and target Java to be 1.7
 
 # Problems to Solve
 
