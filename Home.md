@@ -6,6 +6,8 @@ Welcome to the javatraining wiki!
 
 # Set up a Java build tool
 
+**WARNING** Getting Maven and Gradle right the first time is a learning curve.  The repository has a couple of files you can reference if you prefer to short cut this step.
+
 * Add a Maven _pom.xml_ file ([Maven tutorial] (https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html))
 * And/or add a _build.gradle_ file ([Gradle tutorial](https://docs.gradle.org/current/userguide/tutorial_java_projects.html))
 
